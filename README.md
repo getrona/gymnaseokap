@@ -210,3 +210,4 @@ See `tailwind.config.ts` for the complete design token system:
 
 Private project for Gymnase du Champ de Mars.
 # gymnaseokap
+# gymnaseokap
