@@ -44,3 +44,4 @@ All text meets WCAG AA contrast. A department's `color_accent` may tint underlin
 ## Admin UI
 Same palette, cleaner "product" feel: light/dark toggle, collapsible sidebar (drawer on mobile), Inter only,
 dense readable tables, shadcn/ui components. Polished, never generic.
+ 
