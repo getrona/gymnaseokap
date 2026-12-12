@@ -1,0 +1,355 @@
+{
+  "common": {
+    "learnMore": "Aprann plis",
+    "support": "Sipòte",
+    "admin": "Admin",
+    "language": "Lang"
+  },
+  "nav": {
+    "home": "Lakay",
+    "history": "Istwa",
+    "sports": "Espò",
+    "projects": "Pwojè",
+    "projetLumiere": "Pwojè Limyè",
+    "gallery": "Galri",
+    "news": "Nouvèl",
+    "events": "Evènman",
+    "visit": "Vizite"
+  },
+  "sports": {
+    "hero": {
+      "eyebrow": "Disiplin Nou Yo",
+      "title": "Sèt Espò, Yon Pasyon",
+      "subtitle": "Dekouvri aktivite ki fè Jimnaz Chanmas viv depi plizyè jenerasyon."
+    },
+    "meta": {
+      "title": "Espò | Jimnaz Chanmas",
+      "description": "Tenis, Baskètbòl, Vòlèybòl, Foutbòl, Bòks, Kickboxing, Taekwondo. Dekouvri tout disiplin Jimnaz Chanmas."
+    },
+    "filters": {
+      "tous": "Tout",
+      "raquette": "Rakèt",
+      "ballon": "Balon",
+      "combat": "Konba",
+      "autre": "Lòt"
+    },
+    "count": "{count, plural, =0 {Pa gen espò} =1 {1 espò} other {# espò}}",
+    "learnMore": "Aprann plis",
+    "noResults": "Pa gen espò nan kategori sa a."
+  },
+  "departmentPage": {
+    "quickFacts": {
+      "nextSession": "Pwochen seyon",
+      "ageGroups": "Laj",
+      "levels": "Nivo",
+      "allLevels": "Tout nivo"
+    },
+    "schedule": {
+      "eyebrow": "Orè",
+      "title": "Kilè Pou Nou Antrene",
+      "today": "Jodi a"
+    },
+    "coaches": {
+      "eyebrow": "Ankadreman",
+      "title": "Antrenè Nou Yo"
+    },
+    "gallery": {
+      "eyebrow": "Galri",
+      "title": "Espò An Imaj"
+    },
+    "events": {
+      "eyebrow": "Evènman",
+      "title": "K ap Vini"
+    },
+    "join": {
+      "eyebrow": "Antre",
+      "title": "Kijan Pou Antre",
+      "subtitle": "Pa gen enskripsyon sou entènèt. Vini dirèkteman nan lè antrenman oswa kontakte antrenè a.",
+      "step1": {
+        "title": "Vini nan antrenman yo",
+        "description": "Prezante tèt ou nan lè endike pi wo a"
+      },
+      "step2": {
+        "title": "Kontakte antrenè a",
+        "description": "Oswa ekri nou pou plis enfòmasyon"
+      },
+      "step3": {
+        "title": "Kòmanse",
+        "description": "Antrenè a ap gide ou pou kòmanse"
+      },
+      "whatsapp": "WhatsApp",
+      "call": "Rele",
+      "note": "Kotizasyon ak modalite yo ap eksplike pa antrenè a lè ou fè premye vizit ou."
+    },
+    "navigation": {
+      "previous": "Anvan",
+      "next": "Apre",
+      "allSports": "Tout espò"
+    }
+  },
+  "projects": {
+    "hero": {
+      "eyebrow": "Modernizasyon",
+      "title": "Pwojè Nou Yo",
+      "subtitle": "Ansanm, ann bati avni Jimnaz Chanmas."
+    },
+    "meta": {
+      "title": "Pwojè | Jimnaz Chanmas",
+      "description": "Dekouvri pwojè modernizasyon Jimnaz Chanmas. Pwojè Limyè: enstalasyon solè pou klere jimnaz la."
+    },
+    "noProjects": "Pa gen pwojè aktif pou kounye a."
+  },
+  "projectPage": {
+    "hero": {
+      "raised": "Kolekte",
+      "goal": "Objektif",
+      "updated": "Mizajou",
+      "cta": "Sipòte pwojè sa a"
+    },
+    "problem": {
+      "eyebrow": "Pwoblèm Nan",
+      "title": "Poukisa Limyè Enpòtan",
+      "subtitle": "San limyè, jimnaz la pa ka sèvi kominote a nèt ale.",
+      "card1": {
+        "title": "Orè Limite",
+        "desc": "Jèn yo ka antrene sèlman anvan solèy kouche, sa limite aksè apre lekòl oswa travay."
+      },
+      "card2": {
+        "title": "Sekirite Redui",
+        "desc": "Fènwa ogmante risk aksidan e dekouraje vizitè aswè."
+      },
+      "card3": {
+        "title": "Evènman Enposib",
+        "desc": "Pa gen tounwa aswè, pa gen rasanbleman kominote apre solèy kouche."
+      },
+      "card4": {
+        "title": "Potansyèl Pa Itilize",
+        "desc": "Jimnaz la ta ka sèvi 2 fwa plis lè pa jou ak bon limyè."
+      }
+    },
+    "solution": {
+      "eyebrow": "Solisyon An",
+      "title": "Enèji Solè + LED = Limyè Dirab",
+      "diagram": {
+        "sun": "Solèy",
+        "panels": "Panno",
+        "inverter": "Ondilè",
+        "batteries": "Batri",
+        "lights": "LED"
+      },
+      "whySolar": {
+        "title": "Poukisa Solè?",
+        "text": "Ayiti gen anpil solèy. Enèji solè bay yon solisyon otonòm, dirab ak ekonomik pou bay limyè LED nan jimnaz la san depann sou elektrisite piblik."
+      }
+    },
+    "needs": {
+      "eyebrow": "Sa Nou Bezwen",
+      "title": "Bezwen Nou Yo",
+      "subtitle": "Chak kontribisyon, gwo oswa piti, rapwoche nou de objektif nou.",
+      "unitCost": "Pri inite estime",
+      "cta": "Mwen ka bay sa"
+    },
+    "phases": {
+      "eyebrow": "Etap",
+      "title": "Plan Nou",
+      "status": {
+        "pending": "Pou vini",
+        "in_progress": "An kou",
+        "completed": "Fini"
+      },
+      "target": "Delè"
+    },
+    "transparency": {
+      "eyebrow": "Transparans",
+      "title": "Suivi Lajan Yo",
+      "subtitle": "Chak goud konte. Men kijan n ap itilize kontribisyon ou yo.",
+      "updates": "Mizajou",
+      "expenses": "Depans Piblik",
+      "table": {
+        "date": "Dat",
+        "description": "Deskripsyon",
+        "amount": "Montan",
+        "total": "Total"
+      }
+    },
+    "supporters": {
+      "eyebrow": "Mèsi",
+      "title": "Mi Sipòtè Yo",
+      "subtitle": "Yo chwazi klere Chanmas.",
+      "anonymous": "Anonim",
+      "empty": "Se premye moun ki sipòte pwojè sa a!"
+    },
+    "share": {
+      "eyebrow": "Pataje",
+      "title": "Bay Nouvèl La",
+      "subtitle": "Plis nou anpil, pi vit nou klere jimnaz la.",
+      "copyLink": "Kopye lyen",
+      "copied": "Kopye!"
+    },
+    "stickyBar": {
+      "cta": "Sipòte"
+    }
+  },
+  "footer": {
+    "mission": "Modernize Jimnaz Chanmas pou sèvi kominote Okap",
+    "quickLinks": "Lyen rapid",
+    "contact": "Kontak",
+    "followUs": "Suiv nou"
+  },
+  "home": {
+    "hero": {
+      "title": "Kè Espò Okap",
+      "subtitle": "Depi plizyè jenerasyon, Jimnaz Chanmas fòme atlèt Okap. Ede nou klere li.",
+      "supportCta": "Sipòte Pwojè Limyè",
+      "discoverCta": "Dekouvri espò yo"
+    },
+    "lightsOn": {
+      "title": "Lights On",
+      "description": "Jodi a, jimnaz la pa gen limyè. Ansanm, ann chanje sa.",
+      "cta": "Kontribye nan pwojè a"
+    },
+    "sports": {
+      "eyebrow": "Espò Nou Yo",
+      "title": "Sèt Disiplin",
+      "subtitle": "Depi tenis rive nan taekwondo, dekouvri divèsite espò jimnaz la."
+    },
+    "story": {
+      "eyebrow": "Istwa Nou",
+      "title": "Jenerasyon Atlèt",
+      "excerpt": "Depi kreyasyon li, Jimnaz Chanmas se kè lavi espò Okap. Dè milye jèn te dekouvri pasyon yo, fòje disiplin yo epi bati rèv yo.",
+      "cta": "Li istwa nou"
+    },
+    "projects": {
+      "eyebrow": "Modènizasyon",
+      "title": "Pwojè Nou Yo",
+      "subtitle": "Ansanm, ann bay jimnaz la mwayen pou reyalize anbisyon li.",
+      "viewAll": "Wè tout pwojè yo"
+    },
+    "howToHelp": {
+      "eyebrow": "Patisipe",
+      "title": "Kijan Pou Ede",
+      "subtitle": "Kat fason pou kontribye nan modènizasyon jimnaz la.",
+      "donate": {
+        "title": "Bay lajan",
+        "description": "Kontribisyon finansye atravè kanal sekirize nou yo"
+      },
+      "equipment": {
+        "title": "Bay materyèl",
+        "description": "Panno solè, batri, pwojektè LED"
+      },
+      "volunteer": {
+        "title": "Volontè",
+        "description": "Mete konpetans ou nan sèvis pwojè a"
+      },
+      "partner": {
+        "title": "Vin patnè",
+        "description": "Kolaborasyon enstitisyonèl oswa antrepriz"
+      }
+    },
+    "news": {
+      "eyebrow": "Nouvèl",
+      "title": "Dènye Enfòmasyon",
+      "viewAll": "Tout nouvèl yo"
+    },
+    "events": {
+      "eyebrow": "Evènman",
+      "title": "Ap Vini",
+      "viewAll": "Tout evènman yo"
+    },
+    "partners": {
+      "title": "Patnè Nou Yo"
+    },
+    "closingCta": {
+      "title": "Ann Fè Jimnaz La Klere",
+      "description": "Chak kontribisyon konte. Ansanm, ann bay yon nouvo lavi nan kote enblemik Okap sa a.",
+      "primaryCta": "Sipòte kounye a",
+      "secondaryCta": "Vin wè nou"
+    }
+  },
+  "history": {
+    "hero": {
+      "title": "Yon Istwa, Yon Kominote"
+    },
+    "intro": "[À KONPLETE]\n\nNan kè Chanmas, Jimnaz la okipe yon plas santral nan lavi espò ak kominotè Okap. Depi plizyè jenerasyon, kote enblemik sa a resevwa jèn ak moun ki gen laj, elèv lekòl ak chanpyon, klib lokal ak tounwa rejyonal.\n\n[À KONPLETE]\n\nPlis pase yon senp bilding, jimnaz la se yon kote rankont, yon espas pou disiplin ak depase tèt ou kote karaktè fòme epi amitye pou tout lavi tise.",
+    "timeline": {
+      "title": "Kronoloji Nou"
+    },
+    "testimonials": {
+      "title": "Vwa Chanmas"
+    },
+    "team": {
+      "title": "Kimoun Nou Ye",
+      "subtitle": "Jimnaz la se pou kominote a ak otorite lokal Okap. Yon gwoup volontè sitwayen mobilize pou modènize li epi asire bon fonksyònman li pou benefis tout moun. N ap travay ak respè ak transparans pou sèvi vil nou an."
+    },
+    "closingCta": {
+      "title": "Ann Ekri Pwochen Chapit La",
+      "description": "Pwojè Limyè ap pèmèt jimnaz la sèvi kominote a jiska aswè. Kontribisyon ou fè pati istwa sa a.",
+      "cta": "Sipòte Pwojè Limyè"
+    }
+  },
+  "support": {
+    "hero": {"eyebrow": "Ansanm", "title": "Sipòte Chanmas", "subtitle": "Kontribisyon ou, kèlkeswa li ye, fè diferans."},
+    "meta": {"title": "Sipòte | Jimnaz Chanmas", "description": "Sipòte modernizasyon Jimnaz Chanmas. Don finansye, materyèl, volontè, patenarya."},
+    "legalNotice": "Nou se yon gwoup volontè k ap travay pou byenèt jimnaz kominote a. Nou pa yon òganizasyon charitab anrejistre. Don yo pa dedwi nan taks.",
+    "donate": {"eyebrow": "Kontribye", "title": "Bay", "subtitle": "Sipò finansye ou ba nou finanse pwojè modernizasyon.", "international": "Metòd Entènasyonal", "local": "Metòd Lokal", "bankDetails": "Detay Bank", "cardLink": "Kat kredi", "whereMoneyGoes": {"title": "Kote Lajan Ou Ale", "text": "Chak kontribisyon finanse Pwojè Limyè dirèkteman. Gade depans piblik nou pou transparans total.", "link": "Wè transparans pwojè a"}, "noMethodsAvailable": "Metòd peman an preparasyon."},
+    "material": {"eyebrow": "An Nati", "title": "Bay Materyèl", "subtitle": "Ou ka bay panno solè, batri, ekipman? Fè nou konnen.", "form": {"name": "Non", "email": "Imel", "phone": "Telefòn / WhatsApp", "country": "Peyi", "organization": "Òganizasyon", "itemType": "Tip atik", "quantity": "Kantite", "message": "Mesaj adisyonèl", "anonymous": "Rete anonim", "showPublicly": "Afiche non mwen sou mi sipòtè yo", "submit": "Voye Angajman Mwen", "submitting": "K ap voye...", "submitError": "Echwe. Eseye ankò."}, "itemTypes": {"solar_panels": "Panno solè", "batteries": "Batri", "inverters": "Ondilè", "lighting": "Limyè LED", "cables": "Kab", "sports_equipment": "Ekipman espò", "other": "Lòt"}, "success": {"title": "Mèsi Pou Angajman Ou!", "message": "Nou resevwa pwomès ou. Ekip nou ap kontakte ou byento.", "sharePrompt": "Pataje pwojè a ak rezo ou:", "submitAnother": "Fè yon lòt angajman", "viewProject": "Wè pwojè a"}},
+    "volunteer": {"eyebrow": "Volontè", "title": "Bay Tan Ou", "subtitle": "Konpetans ak enèji ou enpòtan. Antre nan ekip la.", "form": {"name": "Non", "email": "Imel", "phone": "Telefòn / WhatsApp", "country": "Peyi", "skills": "Konpetans ou", "message": "Prezante tèt ou", "messagePlaceholder": "Dekri eksperyans ak disponibilite ou...", "submit": "Pwopoze Èd Mwen", "submitting": "K ap voye...", "submitError": "Echwe. Eseye ankò."}, "skills": {"electrician": "Elektrisyen", "engineer": "Enjenyè", "coach": "Antrenè espò", "photographer": "Fotograf", "communication": "Kominikasyon", "other": "Lòt"}, "success": {"title": "Aplikasyon Resevwa!", "message": "Mèsi pou vle bay tan ou. Nap etidye aplikasyon ou epi kontakte ou.", "submitAnother": "Voye yon lòt aplikasyon"}},
+    "partnership": {"eyebrow": "Patnè", "title": "Vin Patnè", "subtitle": "Òganizasyon, antrepriz: asosye non ou ak renouvèlman Jimnaz Chanmas.", "tiers": {"gold": {"name": "Lò", "benefit1": "Logo sou sit wèb + rezo sosyal", "benefit2": "Mansyon nan evènman", "benefit3": "Rapò anyèl"}, "silver": {"name": "Ajan", "benefit1": "Logo sou sit wèb", "benefit2": "Remèsiman sou rezo sosyal", "benefit3": "Bilten chak twazyèm mwa"}, "bronze": {"name": "Bwonz", "benefit1": "Mansyon sou sit wèb", "benefit2": "Sètifika rekonesans", "benefit3": "Mizajou regilyè"}}, "form": {"title": "Demann Patenarya", "name": "Non", "email": "Imel", "phone": "Telefòn", "organization": "Òganizasyon", "tier": "Nivo ou vle", "tierPlaceholder": "Chwazi yon nivo", "customTier": "Patenarya pèsonalize", "message": "Pwopozisyon ou", "messagePlaceholder": "Dekri òganizasyon ou ak kijan ou vle enplike...", "submit": "Voye Demann", "submitting": "K ap voye...", "submitError": "Echwe. Eseye ankò."}, "success": {"title": "Demann Voye!", "message": "Nou kontan pou enterè ou. Ekip nou ap etidye pwopozisyon ou.", "submitAnother": "Voye yon lòt demann"}},
+    "faq": {"eyebrow": "Kesyon Souvan", "title": "Ou Gen Kesyon?"}
+  },
+  "gallery": {
+    "hero": {
+      "eyebrow": "Souvni",
+      "title": "Galri",
+      "subtitle": "Dekouvri istwa Jimnaz Chanmas nan imaj ak videyo."
+    },
+    "meta": {
+      "title": "Galri | Jimnaz Chanmas",
+      "description": "Foto ak videyo Jimnaz Chanmas, espò ak pwojè modènizasyon."
+    },
+    "noMedia": "Pa gen okenn medya ak filt sa yo.",
+    "previous": "Anvan",
+    "viewMore": "Wè Plis",
+    "pageNumber": "Paj {page}"
+  },
+  "news": {
+    "hero": {
+      "eyebrow": "Aktyalite",
+      "title": "Nouvèl Jimnaz La",
+      "subtitle": "Rete enfòme sou dènye evènman ak devlopman nan Jimnaz Chanmas."
+    },
+    "meta": {
+      "title": "Aktyalite | Jimnaz Chanmas",
+      "description": "Dènye nouvèl ak aktyalite Jimnaz Chanmas ak espò li yo."
+    },
+    "noNews": "Pa gen okenn aktyalite.",
+    "previous": "Anvan",
+    "viewMore": "Wè Plis",
+    "pageNumber": "Paj {page}",
+    "relatedNews": "Atik Konekte",
+    "backToNews": "Tounen nan aktyalite yo"
+  },
+  "visit": {
+    "hero": {
+      "eyebrow": "Vizite Nou",
+      "title": "Vini Nan Jimnaz La",
+      "subtitle": "Dekouvri enfrastrikti nou yo, tcheke orè yo epi kontakte nou."
+    },
+    "meta": {
+      "title": "Vizite | Jimnaz Chanmas",
+      "description": "Adrès, orè, règleman ak enfòmasyon kontak pou Jimnaz Chanmas nan Okap."
+    },
+    "location": {
+      "title": "Kote Nou Ye"
+    },
+    "schedule": {
+      "title": "Orè Pa Espò"
+    },
+    "rules": {
+      "title": "Règ Jimnaz La"
+    },
+    "contact": {
+      "title": "Kontakte Nou"
+    }
+  }
+}

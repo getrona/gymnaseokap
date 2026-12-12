@@ -1,0 +1,355 @@
+{
+  "common": {
+    "learnMore": "Learn more",
+    "support": "Support",
+    "admin": "Admin",
+    "language": "Language"
+  },
+  "nav": {
+    "home": "Home",
+    "history": "History",
+    "sports": "Sports",
+    "projects": "Projects",
+    "projetLumiere": "Projet Lumière",
+    "gallery": "Gallery",
+    "news": "News",
+    "events": "Events",
+    "visit": "Visit"
+  },
+  "sports": {
+    "hero": {
+      "eyebrow": "Our Disciplines",
+      "title": "Seven Sports, One Passion",
+      "subtitle": "Discover the activities that have kept the Gymnase du Champ de Mars alive for generations."
+    },
+    "meta": {
+      "title": "Sports | Gymnase du Champ de Mars",
+      "description": "Tennis, Basketball, Volleyball, Football, Boxing, Kickboxing, Taekwondo. Discover all disciplines at the Gymnase du Champ de Mars."
+    },
+    "filters": {
+      "tous": "All",
+      "raquette": "Racquet",
+      "ballon": "Ball",
+      "combat": "Combat",
+      "autre": "Other"
+    },
+    "count": "{count, plural, =0 {No sports} =1 {1 sport} other {# sports}}",
+    "learnMore": "Learn more",
+    "noResults": "No sports found in this category."
+  },
+  "departmentPage": {
+    "quickFacts": {
+      "nextSession": "Next session",
+      "ageGroups": "Ages",
+      "levels": "Levels",
+      "allLevels": "All levels"
+    },
+    "schedule": {
+      "eyebrow": "Schedule",
+      "title": "When We Train",
+      "today": "Today"
+    },
+    "coaches": {
+      "eyebrow": "Coaching",
+      "title": "Our Coaches"
+    },
+    "gallery": {
+      "eyebrow": "Gallery",
+      "title": "Sports in Pictures"
+    },
+    "events": {
+      "eyebrow": "Events",
+      "title": "Upcoming"
+    },
+    "join": {
+      "eyebrow": "Join",
+      "title": "How to Join",
+      "subtitle": "No online registration. Come directly during training hours or contact the coach.",
+      "step1": {
+        "title": "Come to training",
+        "description": "Show up at the times listed above"
+      },
+      "step2": {
+        "title": "Contact the coach",
+        "description": "Or write to us for more information"
+      },
+      "step3": {
+        "title": "Get started",
+        "description": "The coach will guide you to begin"
+      },
+      "whatsapp": "WhatsApp",
+      "call": "Call",
+      "note": "Membership fees and details will be explained by the coach during your first visit."
+    },
+    "navigation": {
+      "previous": "Previous",
+      "next": "Next",
+      "allSports": "All sports"
+    }
+  },
+  "projects": {
+    "hero": {
+      "eyebrow": "Modernization",
+      "title": "Our Projects",
+      "subtitle": "Together, let's build the future of the Gymnase du Champ de Mars."
+    },
+    "meta": {
+      "title": "Projects | Gymnase du Champ de Mars",
+      "description": "Discover the modernization projects of the Gymnase du Champ de Mars. Projet Lumière: solar installation to light up the gymnasium."
+    },
+    "noProjects": "No active projects at the moment."
+  },
+  "projectPage": {
+    "hero": {
+      "raised": "Raised",
+      "goal": "Goal",
+      "updated": "Updated on",
+      "cta": "Support this project"
+    },
+    "problem": {
+      "eyebrow": "The Problem",
+      "title": "Why Light Is Essential",
+      "subtitle": "Without lighting, the gymnasium cannot fully serve its community.",
+      "card1": {
+        "title": "Limited Hours",
+        "desc": "Young people can only train before sunset, limiting access after school or work."
+      },
+      "card2": {
+        "title": "Reduced Safety",
+        "desc": "Darkness increases accident risks and discourages evening visitors."
+      },
+      "card3": {
+        "title": "Events Impossible",
+        "desc": "No night tournaments, no community gatherings after sunset."
+      },
+      "card4": {
+        "title": "Untapped Potential",
+        "desc": "The gymnasium could serve 2x more hours per day with good lighting."
+      }
+    },
+    "solution": {
+      "eyebrow": "The Solution",
+      "title": "Solar Energy + LED = Sustainable Light",
+      "diagram": {
+        "sun": "Sun",
+        "panels": "Panels",
+        "inverter": "Inverter",
+        "batteries": "Batteries",
+        "lights": "LEDs"
+      },
+      "whySolar": {
+        "title": "Why Solar?",
+        "text": "Haiti benefits from exceptional sunshine. Solar energy offers an autonomous, sustainable, and economical solution to power the gymnasium's LED lighting without depending on the electrical grid."
+      }
+    },
+    "needs": {
+      "eyebrow": "What We Need",
+      "title": "Our Needs",
+      "subtitle": "Every contribution, large or small, brings us closer to our goal.",
+      "unitCost": "Estimated unit cost",
+      "cta": "I can provide this"
+    },
+    "phases": {
+      "eyebrow": "Phases",
+      "title": "Our Roadmap",
+      "status": {
+        "pending": "Upcoming",
+        "in_progress": "In Progress",
+        "completed": "Completed"
+      },
+      "target": "Target"
+    },
+    "transparency": {
+      "eyebrow": "Transparency",
+      "title": "Fund Tracking",
+      "subtitle": "Every penny counts. Here's how we use your contributions.",
+      "updates": "Updates",
+      "expenses": "Public Expenses",
+      "table": {
+        "date": "Date",
+        "description": "Description",
+        "amount": "Amount",
+        "total": "Total"
+      }
+    },
+    "supporters": {
+      "eyebrow": "Thank You",
+      "title": "Wall of Supporters",
+      "subtitle": "They chose to light up the Champ de Mars.",
+      "anonymous": "Anonymous",
+      "empty": "Be the first to support this project!"
+    },
+    "share": {
+      "eyebrow": "Share",
+      "title": "Spread the Word",
+      "subtitle": "The more we are, the faster we light up the gymnasium.",
+      "copyLink": "Copy link",
+      "copied": "Copied!"
+    },
+    "stickyBar": {
+      "cta": "Support"
+    }
+  },
+  "footer": {
+    "mission": "Modernize the Gymnase du Champ de Mars to serve the Cap-Haïtien community",
+    "quickLinks": "Quick links",
+    "contact": "Contact",
+    "followUs": "Follow us"
+  },
+  "home": {
+    "hero": {
+      "title": "The Sports Heart of Cap",
+      "subtitle": "For generations, the Gymnase du Champ de Mars has trained Cap-Haïtien's athletes. Help us light it up.",
+      "supportCta": "Support Projet Lumière",
+      "discoverCta": "Discover our sports"
+    },
+    "lightsOn": {
+      "title": "Lights On",
+      "description": "Today, the gymnasium has no lighting. Together, let's change that.",
+      "cta": "Contribute to the project"
+    },
+    "sports": {
+      "eyebrow": "Our Sports",
+      "title": "Seven Disciplines",
+      "subtitle": "From tennis to taekwondo, discover the gymnasium's sports diversity."
+    },
+    "story": {
+      "eyebrow": "Our Story",
+      "title": "Generations of Athletes",
+      "excerpt": "Since its founding, the Gymnase du Champ de Mars has been the heart of sports life in Cap-Haïtien. Thousands of young people have discovered their passion, forged their discipline, and built their dreams here.",
+      "cta": "Read our story"
+    },
+    "projects": {
+      "eyebrow": "Modernization",
+      "title": "Our Projects",
+      "subtitle": "Together, let's give the gymnasium the means to achieve its ambitions.",
+      "viewAll": "View all projects"
+    },
+    "howToHelp": {
+      "eyebrow": "Get Involved",
+      "title": "How to Help",
+      "subtitle": "Four ways to contribute to the gymnasium's modernization.",
+      "donate": {
+        "title": "Donate",
+        "description": "Financial contributions through our secure channels"
+      },
+      "equipment": {
+        "title": "Donate equipment",
+        "description": "Solar panels, batteries, LED floodlights"
+      },
+      "volunteer": {
+        "title": "Volunteer",
+        "description": "Put your skills to work for the project"
+      },
+      "partner": {
+        "title": "Become a partner",
+        "description": "Institutional or corporate collaboration"
+      }
+    },
+    "news": {
+      "eyebrow": "News",
+      "title": "Latest Updates",
+      "viewAll": "All news"
+    },
+    "events": {
+      "eyebrow": "Events",
+      "title": "Coming Up",
+      "viewAll": "All events"
+    },
+    "partners": {
+      "title": "Our Partners"
+    },
+    "closingCta": {
+      "title": "Let's Make the Gymnasium Shine",
+      "description": "Every contribution counts. Together, let's give new life to this iconic Cap-Haïtien landmark.",
+      "primaryCta": "Support now",
+      "secondaryCta": "Visit us"
+    }
+  },
+  "history": {
+    "hero": {
+      "title": "A History, A Community"
+    },
+    "intro": "[TO COMPLETE]\n\nAt the heart of the Champ de Mars, the Gymnasium occupies a central place in the sports and community life of Cap-Haïtien. For generations, this iconic venue has welcomed young and old, schoolchildren and champions, local clubs and regional tournaments.\n\n[TO COMPLETE]\n\nMore than just a building, the gymnasium is a meeting place, a space for discipline and self-improvement where characters are forged and lifelong friendships are formed.",
+    "timeline": {
+      "title": "Our Timeline"
+    },
+    "testimonials": {
+      "title": "Voices from the Champ de Mars"
+    },
+    "team": {
+      "title": "Who We Are",
+      "subtitle": "The gymnasium belongs to the community and local authorities of Cap-Haïtien. A group of volunteer citizens has mobilized to modernize it and ensure its proper functioning for the benefit of all. We work with respect and transparency to serve our city."
+    },
+    "closingCta": {
+      "title": "Let's Write the Next Chapter",
+      "description": "Projet Lumière will allow the gymnasium to serve the community until evening. Your contribution is part of this story.",
+      "cta": "Support Projet Lumière"
+    }
+  },
+  "support": {
+    "hero": {"eyebrow": "Together", "title": "Support The Champ de Mars", "subtitle": "Your contribution, whatever it may be, makes a difference."},
+    "meta": {"title": "Support | Gymnase du Champ de Mars", "description": "Support the modernization of the Gymnase du Champ de Mars. Financial donations, materials, volunteering, partnerships."},
+    "legalNotice": "We are a volunteer group working for the benefit of the community gymnasium. We are not a registered charitable organization. Donations are not tax-deductible.",
+    "donate": {"eyebrow": "Contribute", "title": "Give", "subtitle": "Your financial support fuels our modernization projects.", "international": "International Methods", "local": "Local Methods", "bankDetails": "Bank Details", "cardLink": "Credit card", "whereMoneyGoes": {"title": "Where Your Money Goes", "text": "Every contribution directly funds Projet Lumière. See our public expenses for total transparency.", "link": "View project transparency"}, "noMethodsAvailable": "Payment methods being configured."},
+    "material": {"eyebrow": "In-Kind", "title": "Provide Materials", "subtitle": "Can you provide solar panels, batteries, equipment? Let us know.", "form": {"name": "Name", "email": "Email", "phone": "Phone / WhatsApp", "country": "Country", "organization": "Organization", "itemType": "Item type", "quantity": "Quantity", "message": "Additional message", "anonymous": "Stay anonymous", "showPublicly": "Show my name on supporter wall", "submit": "Send My Pledge", "submitting": "Submitting...", "submitError": "Failed to submit. Try again."}, "itemTypes": {"solar_panels": "Solar panels", "batteries": "Batteries", "inverters": "Inverters", "lighting": "LED lighting", "cables": "Cables", "sports_equipment": "Sports equipment", "other": "Other"}, "success": {"title": "Thank You For Your Pledge!", "message": "We received your material pledge. Our team will contact you soon.", "sharePrompt": "Share the project with your network:", "submitAnother": "Make another pledge", "viewProject": "View project"}},
+    "volunteer": {"eyebrow": "Volunteering", "title": "Offer Your Time", "subtitle": "Your skills and energy are valuable. Join the team.", "form": {"name": "Name", "email": "Email", "phone": "Phone / WhatsApp", "country": "Country", "skills": "Your skills", "message": "Introduce yourself", "messagePlaceholder": "Describe your experience and availability...", "submit": "Offer My Help", "submitting": "Submitting...", "submitError": "Failed to submit. Try again."}, "skills": {"electrician": "Electrician", "engineer": "Engineer", "coach": "Sports coach", "photographer": "Photographer", "communication": "Communication", "other": "Other"}, "success": {"title": "Application Received!", "message": "Thank you for wanting to give your time. We'll review your application and contact you.", "submitAnother": "Submit another application"}},
+    "partnership": {"eyebrow": "Partners", "title": "Become A Partner", "subtitle": "Organizations, businesses: associate your name with the renewal of the Gymnase du Champ de Mars.", "tiers": {"gold": {"name": "Gold", "benefit1": "Logo on website + social media", "benefit2": "Mention at events", "benefit3": "Annual impact report"}, "silver": {"name": "Silver", "benefit1": "Logo on website", "benefit2": "Social media thank you", "benefit3": "Quarterly newsletter"}, "bronze": {"name": "Bronze", "benefit1": "Mention on website", "benefit2": "Certificate of recognition", "benefit3": "Regular updates"}}, "form": {"title": "Partnership Inquiry", "name": "Name", "email": "Email", "phone": "Phone", "organization": "Organization", "tier": "Desired tier", "tierPlaceholder": "Select a tier", "customTier": "Custom partnership", "message": "Your proposal", "messagePlaceholder": "Describe your organization and how you'd like to get involved...", "submit": "Send Inquiry", "submitting": "Submitting...", "submitError": "Failed to submit. Try again."}, "success": {"title": "Inquiry Sent!", "message": "We're excited about your interest. Our team will review your proposal and contact you.", "submitAnother": "Send another inquiry"}},
+    "faq": {"eyebrow": "FAQ", "title": "Have Questions?"}
+  },
+  "gallery": {
+    "hero": {
+      "eyebrow": "Memories",
+      "title": "Gallery",
+      "subtitle": "Discover the history of Gymnase du Champ de Mars through images and videos."
+    },
+    "meta": {
+      "title": "Gallery | Gymnase du Champ de Mars",
+      "description": "Photos and videos of Gymnase du Champ de Mars, sports and modernization projects."
+    },
+    "noMedia": "No media found with these filters.",
+    "previous": "Previous",
+    "viewMore": "View More",
+    "pageNumber": "Page {page}"
+  },
+  "news": {
+    "hero": {
+      "eyebrow": "News",
+      "title": "Gymnasium News",
+      "subtitle": "Stay informed about the latest events and developments at Gymnase du Champ de Mars."
+    },
+    "meta": {
+      "title": "News | Gymnase du Champ de Mars",
+      "description": "Latest news and updates from Gymnase du Champ de Mars and its sports."
+    },
+    "noNews": "No news found.",
+    "previous": "Previous",
+    "viewMore": "View More",
+    "pageNumber": "Page {page}",
+    "relatedNews": "Related Articles",
+    "backToNews": "Back to news"
+  },
+  "visit": {
+    "hero": {
+      "eyebrow": "Visit Us",
+      "title": "Come to the Gymnasium",
+      "subtitle": "Discover our facilities, check schedules, and contact us."
+    },
+    "meta": {
+      "title": "Visit | Gymnase du Champ de Mars",
+      "description": "Address, schedules, rules and contact information for Gymnase du Champ de Mars in Cap-Haïtien."
+    },
+    "location": {
+      "title": "Our Location"
+    },
+    "schedule": {
+      "title": "Schedule by Sport"
+    },
+    "rules": {
+      "title": "Gymnasium Rules"
+    },
+    "contact": {
+      "title": "Contact Us"
+    }
+  }
+}

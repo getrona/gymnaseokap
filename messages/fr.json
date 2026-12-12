@@ -1,0 +1,487 @@
+{
+  "common": {
+    "learnMore": "En savoir plus",
+    "support": "Soutenir",
+    "admin": "Admin",
+    "language": "Langue"
+  },
+  "nav": {
+    "home": "Accueil",
+    "history": "Histoire",
+    "sports": "Sports",
+    "projects": "Projets",
+    "projetLumiere": "Projet Lumière",
+    "gallery": "Galerie",
+    "news": "Actualités",
+    "events": "Événements",
+    "visit": "Visiter"
+  },
+  "sports": {
+    "hero": {
+      "eyebrow": "Nos Disciplines",
+      "title": "Sept Sports, Une Passion",
+      "subtitle": "Découvrez les activités qui font vivre le Gymnase du Champ de Mars depuis des générations."
+    },
+    "meta": {
+      "title": "Sports | Gymnase du Champ de Mars",
+      "description": "Tennis, Basketball, Volleyball, Football, Boxe, Kickboxing, Taekwondo. Découvrez toutes les disciplines du Gymnase du Champ de Mars."
+    },
+    "filters": {
+      "tous": "Tous",
+      "raquette": "Raquette",
+      "ballon": "Ballon",
+      "combat": "Combat",
+      "autre": "Autre"
+    },
+    "count": "{count, plural, =0 {Aucun sport} =1 {1 sport} other {# sports}}",
+    "learnMore": "En savoir plus",
+    "noResults": "Aucun sport trouvé dans cette catégorie."
+  },
+  "departmentPage": {
+    "quickFacts": {
+      "nextSession": "Prochaine séance",
+      "ageGroups": "Âges",
+      "levels": "Niveaux",
+      "allLevels": "Tous niveaux"
+    },
+    "schedule": {
+      "eyebrow": "Horaires",
+      "title": "Quand Nous Entraîner",
+      "today": "Aujourd'hui"
+    },
+    "coaches": {
+      "eyebrow": "Encadrement",
+      "title": "Nos Entraîneurs"
+    },
+    "gallery": {
+      "eyebrow": "Galerie",
+      "title": "Le Sport en Images"
+    },
+    "events": {
+      "eyebrow": "Événements",
+      "title": "À Venir"
+    },
+    "join": {
+      "eyebrow": "Rejoindre",
+      "title": "Comment Nous Rejoindre",
+      "subtitle": "Pas d'inscription en ligne. Venez directement aux heures d'entraînement ou contactez l'entraîneur.",
+      "step1": {
+        "title": "Venez aux entraînements",
+        "description": "Présentez-vous aux horaires indiqués ci-dessus"
+      },
+      "step2": {
+        "title": "Contactez l'entraîneur",
+        "description": "Ou écrivez-nous pour plus d'informations"
+      },
+      "step3": {
+        "title": "Commencez",
+        "description": "L'entraîneur vous guidera pour débuter"
+      },
+      "whatsapp": "WhatsApp",
+      "call": "Appeler",
+      "note": "Les cotisations et modalités seront expliquées par l'entraîneur lors de votre première visite."
+    },
+    "navigation": {
+      "previous": "Précédent",
+      "next": "Suivant",
+      "allSports": "Tous les sports"
+    }
+  },
+  "projects": {
+    "hero": {
+      "eyebrow": "Modernisation",
+      "title": "Nos Projets",
+      "subtitle": "Ensemble, construisons l'avenir du Gymnase du Champ de Mars."
+    },
+    "meta": {
+      "title": "Projets | Gymnase du Champ de Mars",
+      "description": "Découvrez les projets de modernisation du Gymnase du Champ de Mars. Projet Lumière : installation solaire pour éclairer le gymnase."
+    },
+    "noProjects": "Aucun projet actif pour le moment."
+  },
+  "projectPage": {
+    "hero": {
+      "raised": "Collecté",
+      "goal": "Objectif",
+      "updated": "Mis à jour le",
+      "cta": "Soutenir ce projet"
+    },
+    "problem": {
+      "eyebrow": "Le Problème",
+      "title": "Pourquoi La Lumière Est Essentielle",
+      "subtitle": "Sans éclairage, le gymnase ne peut servir sa communauté pleinement.",
+      "card1": {
+        "title": "Horaires Limités",
+        "desc": "Les jeunes ne peuvent s'entraîner qu'avant le coucher du soleil, limitant l'accès après l'école ou le travail."
+      },
+      "card2": {
+        "title": "Sécurité Réduite",
+        "desc": "L'obscurité augmente les risques d'accidents et décourage les visiteurs le soir."
+      },
+      "card3": {
+        "title": "Événements Impossibles",
+        "desc": "Pas de tournois nocturnes, pas de rassemblements communautaires après le coucher du soleil."
+      },
+      "card4": {
+        "title": "Potentiel Inexploité",
+        "desc": "Le gymnase pourrait servir 2x plus d'heures par jour avec un bon éclairage."
+      }
+    },
+    "solution": {
+      "eyebrow": "La Solution",
+      "title": "Énergie Solaire + LED = Lumière Durable",
+      "diagram": {
+        "sun": "Soleil",
+        "panels": "Panneaux",
+        "inverter": "Onduleur",
+        "batteries": "Batteries",
+        "lights": "LED"
+      },
+      "whySolar": {
+        "title": "Pourquoi Le Solaire ?",
+        "text": "Haïti bénéficie d'un ensoleillement exceptionnel. L'énergie solaire offre une solution autonome, durable et économique pour alimenter l'éclairage LED du gymnase sans dépendre du réseau électrique."
+      }
+    },
+    "needs": {
+      "eyebrow": "Ce Dont Nous Avons Besoin",
+      "title": "Nos Besoins",
+      "subtitle": "Chaque contribution, grande ou petite, nous rapproche de notre objectif.",
+      "unitCost": "Coût unitaire estimé",
+      "cta": "Je peux fournir ça"
+    },
+    "phases": {
+      "eyebrow": "Étapes",
+      "title": "Notre Feuille de Route",
+      "status": {
+        "pending": "À venir",
+        "in_progress": "En cours",
+        "completed": "Terminé"
+      },
+      "target": "Échéance"
+    },
+    "transparency": {
+      "eyebrow": "Transparence",
+      "title": "Suivi des Fonds",
+      "subtitle": "Chaque gourde compte. Voici comment nous utilisons vos contributions.",
+      "updates": "Mises à Jour",
+      "expenses": "Dépenses Publiques",
+      "table": {
+        "date": "Date",
+        "description": "Description",
+        "amount": "Montant",
+        "total": "Total"
+      }
+    },
+    "supporters": {
+      "eyebrow": "Merci",
+      "title": "Mur des Soutiens",
+      "subtitle": "Ils ont choisi d'illuminer le Champ de Mars.",
+      "anonymous": "Anonyme",
+      "empty": "Soyez le premier à soutenir ce projet !"
+    },
+    "share": {
+      "eyebrow": "Partagez",
+      "title": "Faites Passer le Mot",
+      "subtitle": "Plus nous sommes nombreux, plus vite nous éclairons le gymnase.",
+      "copyLink": "Copier le lien",
+      "copied": "Copié !"
+    },
+    "stickyBar": {
+      "cta": "Soutenir"
+    }
+  },
+  "support": {
+    "hero": {
+      "eyebrow": "Ensemble",
+      "title": "Soutenir Le Champ de Mars",
+      "subtitle": "Votre contribution, quelle qu'elle soit, fait la différence."
+    },
+    "meta": {
+      "title": "Soutenir | Gymnase du Champ de Mars",
+      "description": "Soutenez la modernisation du Gymnase du Champ de Mars. Dons financiers, matériel, bénévolat, partenariats."
+    },
+    "legalNotice": "Nous sommes un groupe de volontaires travaillant pour le bien du gymnase communautaire. Nous ne sommes pas une organisation caritative enregistrée. Les dons ne sont pas déductibles d'impôts.",
+    "donate": {
+      "eyebrow": "Contribuer",
+      "title": "Donner",
+      "subtitle": "Votre soutien financier alimente nos projets de modernisation.",
+      "international": "Méthodes Internationales",
+      "local": "Méthodes Locales",
+      "bankDetails": "Coordonnées Bancaires",
+      "cardLink": "Carte bancaire",
+      "whereMoneyGoes": {
+        "title": "Où Va Votre Argent",
+        "text": "Chaque contribution finance directement le Projet Lumière. Consultez nos dépenses publiques pour une transparence totale.",
+        "link": "Voir la transparence du projet"
+      },
+      "noMethodsAvailable": "Méthodes de paiement en cours de configuration."
+    },
+    "material": {
+      "eyebrow": "En Nature",
+      "title": "Fournir Du Matériel",
+      "subtitle": "Vous pouvez fournir des panneaux solaires, batteries, équipement? Faites-nous savoir.",
+      "form": {
+        "name": "Nom",
+        "email": "Email",
+        "phone": "Téléphone / WhatsApp",
+        "country": "Pays",
+        "organization": "Organisation",
+        "itemType": "Type d'article",
+        "quantity": "Quantité",
+        "message": "Message additionnel",
+        "anonymous": "Rester anonyme",
+        "showPublicly": "Afficher mon nom sur le mur des soutiens",
+        "submit": "Envoyer Mon Engagement",
+        "submitting": "Envoi en cours...",
+        "submitError": "Échec de l'envoi. Réessayez."
+      },
+      "itemTypes": {
+        "solar_panels": "Panneaux solaires",
+        "batteries": "Batteries",
+        "inverters": "Onduleurs",
+        "lighting": "Éclairage LED",
+        "cables": "Câbles",
+        "sports_equipment": "Équipement sportif",
+        "other": "Autre"
+      },
+      "success": {
+        "title": "Merci Pour Votre Engagement !",
+        "message": "Nous avons bien reçu votre promesse de don matériel. Notre équipe vous contactera bientôt.",
+        "sharePrompt": "Partagez le projet avec votre réseau :",
+        "submitAnother": "Faire un autre engagement",
+        "viewProject": "Voir le projet"
+      }
+    },
+    "volunteer": {
+      "eyebrow": "Bénévolat",
+      "title": "Offrir Votre Temps",
+      "subtitle": "Vos compétences et votre énergie sont précieuses. Rejoignez l'équipe.",
+      "form": {
+        "name": "Nom",
+        "email": "Email",
+        "phone": "Téléphone / WhatsApp",
+        "country": "Pays",
+        "skills": "Vos compétences",
+        "message": "Présentez-vous",
+        "messagePlaceholder": "Décrivez votre expérience et votre disponibilité...",
+        "submit": "Proposer Mon Aide",
+        "submitting": "Envoi en cours...",
+        "submitError": "Échec de l'envoi. Réessayez."
+      },
+      "skills": {
+        "electrician": "Électricien",
+        "engineer": "Ingénieur",
+        "coach": "Entraîneur sportif",
+        "photographer": "Photographe",
+        "communication": "Communication",
+        "other": "Autre"
+      },
+      "success": {
+        "title": "Candidature Reçue !",
+        "message": "Merci de vouloir donner de votre temps. Nous examinerons votre candidature et vous contacterons.",
+        "submitAnother": "Envoyer une autre candidature"
+      }
+    },
+    "partnership": {
+      "eyebrow": "Partenaires",
+      "title": "Devenir Partenaire",
+      "subtitle": "Organisations, entreprises: associez votre nom au renouveau du Gymnase du Champ de Mars.",
+      "tiers": {
+        "gold": {
+          "name": "Or",
+          "benefit1": "Logo sur site web + réseaux sociaux",
+          "benefit2": "Mention lors des événements",
+          "benefit3": "Rapport annuel d'impact"
+        },
+        "silver": {
+          "name": "Argent",
+          "benefit1": "Logo sur site web",
+          "benefit2": "Remerciement sur réseaux sociaux",
+          "benefit3": "Newsletter trimestrielle"
+        },
+        "bronze": {
+          "name": "Bronze",
+          "benefit1": "Mention sur site web",
+          "benefit2": "Certificat de reconnaissance",
+          "benefit3": "Mises à jour régulières"
+        }
+      },
+      "form": {
+        "title": "Demande de Partenariat",
+        "name": "Nom",
+        "email": "Email",
+        "phone": "Téléphone",
+        "organization": "Organisation",
+        "tier": "Niveau souhaité",
+        "tierPlaceholder": "Sélectionnez un niveau",
+        "customTier": "Partenariat sur mesure",
+        "message": "Votre proposition",
+        "messagePlaceholder": "Décrivez votre organisation et comment vous souhaitez vous impliquer...",
+        "submit": "Envoyer La Demande",
+        "submitting": "Envoi en cours...",
+        "submitError": "Échec de l'envoi. Réessayez."
+      },
+      "success": {
+        "title": "Demande Envoyée !",
+        "message": "Nous sommes ravis de votre intérêt. Notre équipe étudiera votre proposition et vous contactera.",
+        "submitAnother": "Envoyer une autre demande"
+      }
+    },
+    "faq": {
+      "eyebrow": "Questions Fréquentes",
+      "title": "Vous Avez Des Questions ?"
+    }
+  },
+  "gallery": {
+    "hero": {
+      "eyebrow": "Souvenirs",
+      "title": "Galerie",
+      "subtitle": "Découvrez l'histoire du Gymnase du Champ de Mars en images et vidéos."
+    },
+    "meta": {
+      "title": "Galerie | Gymnase du Champ de Mars",
+      "description": "Photos et vidéos du Gymnase du Champ de Mars, des sports et des projets de modernisation."
+    },
+    "noMedia": "Aucun média trouvé avec ces filtres.",
+    "previous": "Précédent",
+    "viewMore": "Voir plus",
+    "pageNumber": "Page {page}"
+  },
+  "news": {
+    "hero": {
+      "eyebrow": "Actualités",
+      "title": "Nouvelles du Gymnase",
+      "subtitle": "Restez informé des derniers événements et développements au Gymnase du Champ de Mars."
+    },
+    "meta": {
+      "title": "Actualités | Gymnase du Champ de Mars",
+      "description": "Dernières nouvelles et actualités du Gymnase du Champ de Mars et de ses sports."
+    },
+    "noNews": "Aucune actualité trouvée.",
+    "previous": "Précédent",
+    "viewMore": "Voir plus",
+    "pageNumber": "Page {page}",
+    "relatedNews": "Articles Connexes",
+    "backToNews": "Retour aux actualités"
+  },
+  "visit": {
+    "hero": {
+      "eyebrow": "Visitez-nous",
+      "title": "Venez au Gymnase",
+      "subtitle": "Découvrez nos installations, consultez les horaires et contactez-nous."
+    },
+    "meta": {
+      "title": "Visiter | Gymnase du Champ de Mars",
+      "description": "Adresse, horaires, règlement et contact du Gymnase du Champ de Mars à Cap-Haïtien."
+    },
+    "location": {
+      "title": "Notre Emplacement"
+    },
+    "schedule": {
+      "title": "Horaires par Discipline"
+    },
+    "rules": {
+      "title": "Règlement du Gymnase"
+    },
+    "contact": {
+      "title": "Contactez-Nous"
+    }
+  },
+  "footer": {
+    "mission": "Moderniser le Gymnase du Champ de Mars pour servir la communauté de Cap-Haïtien",
+    "quickLinks": "Liens rapides",
+    "contact": "Contact",
+    "followUs": "Suivez-nous"
+  },
+  "home": {
+    "hero": {
+      "title": "Le Cœur Sportif du Cap",
+      "subtitle": "Depuis des générations, le Gymnase du Champ de Mars forme les athlètes de Cap-Haïtien. Aidez-nous à l'illuminer.",
+      "supportCta": "Soutenir le Projet Lumière",
+      "discoverCta": "Découvrir les sports"
+    },
+    "lightsOn": {
+      "title": "Lights On",
+      "description": "Aujourd'hui, le gymnase n'a pas d'éclairage. Ensemble, changeons ça.",
+      "cta": "Contribuer au projet"
+    },
+    "sports": {
+      "eyebrow": "Nos Sports",
+      "title": "Sept Disciplines",
+      "subtitle": "Du tennis au taekwondo, découvrez la diversité sportive du gymnase."
+    },
+    "story": {
+      "eyebrow": "Notre Histoire",
+      "title": "Des Générations d'Athlètes",
+      "excerpt": "Depuis sa fondation, le Gymnase du Champ de Mars est le cœur de la vie sportive capoise. Des milliers de jeunes y ont découvert leur passion, forgé leur discipline et construit leurs rêves.",
+      "cta": "Lire notre histoire"
+    },
+    "projects": {
+      "eyebrow": "Modernisation",
+      "title": "Nos Projets",
+      "subtitle": "Ensemble, donnons au gymnase les moyens de ses ambitions.",
+      "viewAll": "Voir tous les projets"
+    },
+    "howToHelp": {
+      "eyebrow": "Participer",
+      "title": "Comment Aider",
+      "subtitle": "Quatre façons de contribuer à la modernisation du gymnase.",
+      "donate": {
+        "title": "Donner",
+        "description": "Contributions financières via nos canaux sécurisés"
+      },
+      "equipment": {
+        "title": "Offrir du matériel",
+        "description": "Panneaux solaires, batteries, projecteurs LED"
+      },
+      "volunteer": {
+        "title": "Bénévolat",
+        "description": "Mettez vos compétences au service du projet"
+      },
+      "partner": {
+        "title": "Devenir partenaire",
+        "description": "Collaboration institutionnelle ou d'entreprise"
+      }
+    },
+    "news": {
+      "eyebrow": "Actualités",
+      "title": "Dernières Nouvelles",
+      "viewAll": "Toutes les actualités"
+    },
+    "events": {
+      "eyebrow": "Événements",
+      "title": "À Venir",
+      "viewAll": "Tous les événements"
+    },
+    "partners": {
+      "title": "Nos Partenaires"
+    },
+    "closingCta": {
+      "title": "Faisons Briller le Gymnase",
+      "description": "Chaque contribution compte. Ensemble, donnons une nouvelle vie à ce lieu emblématique de Cap-Haïtien.",
+      "primaryCta": "Soutenir maintenant",
+      "secondaryCta": "Nous rendre visite"
+    }
+  },
+  "history": {
+    "hero": {
+      "title": "Une Histoire, Une Communauté"
+    },
+    "intro": "[À COMPLÉTER]\n\nAu cœur du Champ de Mars, le Gymnase occupe une place centrale dans la vie sportive et communautaire de Cap-Haïtien. Depuis des générations, ce lieu emblématique accueille jeunes et moins jeunes, écoliers et champions, clubs locaux et tournois régionaux.\n\n[À COMPLÉTER]\n\nPlus qu'un simple bâtiment, le gymnase est un espace de rencontre, de discipline et de dépassement de soi où se forgent les caractères et se tissent les amitiés qui dureront toute une vie.",
+    "timeline": {
+      "title": "Notre Chronologie"
+    },
+    "testimonials": {
+      "title": "Voix du Champ de Mars"
+    },
+    "team": {
+      "title": "Qui Sommes-Nous",
+      "subtitle": "Le gymnase appartient à la communauté et aux autorités locales de Cap-Haïtien. Un groupe de bénévoles citoyens s'est mobilisé pour le moderniser et assurer son bon fonctionnement au bénéfice de tous. Nous travaillons avec respect et transparence pour servir notre ville."
+    },
+    "closingCta": {
+      "title": "Écrivons le Prochain Chapitre",
+      "description": "Le Projet Lumière permettra au gymnase de servir la communauté jusqu'au soir. Votre contribution fait partie de cette histoire.",
+      "cta": "Soutenir le Projet Lumière"
+    }
+  }
+}

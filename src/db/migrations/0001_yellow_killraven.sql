@@ -1,0 +1,1 @@
+ALTER TABLE "pledges" ALTER COLUMN "project_id" DROP NOT NULL;
